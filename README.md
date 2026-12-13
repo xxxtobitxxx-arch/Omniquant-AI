@@ -1,2 +1,0 @@
-# Omniquant-AI
-My personal
